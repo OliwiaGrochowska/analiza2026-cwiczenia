@@ -20,9 +20,9 @@ pętle i skrypty.
 
 
 
-Ćw. 1.1.: Utworzyłam strukturę `projekt\_demo/` jednym `mkdir` i skrypt
+Ćw. 1.1.: Utworzyłam strukturę 'projekt\_demo' jednym 'mkdir' i skrypt
 
-`lista\_katalogow.sh` (w `blok1/skrypty/`). Wynik zapisałam do `lista.txt`, błędy do `lista.log`.
+'lista\_katalogow.sh' (w 'blok1/skrypty/'). Wynik zapisałam do 'lista.txt', błędy do 'lista.log'.
 
 
 
@@ -30,15 +30,15 @@ pętle i skrypty.
 
 chr7 – 1. Najmniejsza niezerowa liczba zliczeń: LINC0001 (12). Suma protein\_coding: 11580.
 
-> w każdym kroku pętli nadpisuje plik, zostaje tylko ostatnia próbka, a >> dopisuje, 
+'>' w każdym kroku pętli nadpisuje plik, zostaje tylko ostatnia próbka, a '>>' dopisuje, 
 
 więc zostają wszystkie, również te z poprzednich uruchomień.
 
 
 
-Ćw. 1.3.: Utworzyłam środowisko `qc`. Wymieniłam 3 pakiety, a środowisko zawiera 145. Zrobiłam własne środowisko 
+Ćw. 1.3.: Utworzyłam środowisko 'qc'. Wymieniłam 3 pakiety, a środowisko zawiera 145. Zrobiłam własne środowisko 
 
-`seqkit` (wersja 2.14.0), sprawdziłam `mini.fq` i je usunęłam. Pliki `.yml` są w `blok1/envs/`.
+'seqkit' (wersja 2.14.0), sprawdziłam 'mini.fq' i je usunęłam. Pliki '.yml' są w 'blok1/envs/'.
 
 
 
@@ -46,5 +46,5 @@ więc zostają wszystkie, również te z poprzednich uruchomień.
 
 
 
-Ćw. 1.5.: 
+Ćw. 1.5.: muszę uzupełnic
 
